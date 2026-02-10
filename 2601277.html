@@ -1,54 +1,235 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Mvumilivu Online Store</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mvumilivu Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f9f9f9;
+            color: #333;
+        }
+        
+        .page {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        
+        .description {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+        
+        .section-title {
+            color: #2c5282;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+            margin: 30px 0 20px 0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        th {
+            background: #2c5282;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        tr:hover {
+            background: #f7fafc;
+        }
+        
+        .product-img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+        
+        .product-cell {
+            display: flex;
+            align-items: center;
+        }
+        
+        .category {
+            background: #e6f7ff;
+            color: #2c5282;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 14px;
+        }
+        
+        .price {
+            color: #2d3748;
+            font-weight: bold;
+        }
+        
+        .map-container {
+            width: 100%;
+            height: 400px;
+            margin: 20px 0;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #ddd;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+            color: #666;
+        }
+        
+        .summary {
+            background: #f7fafc;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .address {
+            background: #f0fff4;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #38a169;
+        }
+    </style>
 </head>
 <body>
-<h1>Mvumilivu Online Store</h1>
-<p>
-Mvumilivu Online Store is an online shop that sells a variety of items
-including electronics and furniture.
-</p>
-<table border="1">
-    <tr>
-        <th>Product Name</th>
-        <th>Category</th>
-        <th>Quantity</th>
-        <th>Price (Ksh)</th>
-    </tr>
-    <tr>
-        <td>Laptop Pro</td>
-        <td>Electronics</td>
-        <td>10</td>
-        <td>75,000</td>
-    </tr>
-    <tr>
-        <td>Smart X</td>
-        <td>Electronics</td>
-        <td>15</td>
-        <td>40,000</td>
-    </tr>
-    <tr>
-        <td>Office Chair</td>
-        <td>Furniture</td>
-        <td>5</td>
-        <td>12,000</td>
-    </tr>
-    <tr>
-        <td>Dining Table</td>
-        <td>Furniture</td>
-        <td>3</td>
-        <td>35,000</td>
-    </tr>
-</table>
-<h2>Our Location</h2>
-<iframe
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.818110700728!2d36.817223!3d-1.286389"
-    width="400"
-    height="300"
-    style="border:0;"
-    allowfullscreen=""
-    loading="lazy">
-</iframe>
+    <div class="page">
+        <h1>Mvumilivu Online Store</h1>
+        <p class="description">
+            We sell quality electronics and furniture at affordable prices. 
+            Visit us online or at our physical store in Nairobi.
+        </p>
+        
+        <h2 class="section-title">Our Products</h2>
+        
+        <table>
+            <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Quantity</th>
+                <th>Price (Ksh)</th>
+            </tr>
+            
+            <tr>
+                <td>
+                    <div class="product-cell">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-1.2.1&auto=format&fit=crop&w=150&q=80" 
+                             alt="Laptop" class="product-img">
+                        <span>Laptop Pro</span>
+                    </div>
+                </td>
+                <td><span class="category">Electronics</span></td>
+                <td>10</td>
+                <td class="price">75,000</td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <div class="product-cell">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-1.2.1&auto=format&fit=crop&w=150&q=80" 
+                             alt="Phone" class="product-img">
+                        <span>Smart X</span>
+                    </div>
+                </td>
+                <td><span class="category">Electronics</span></td>
+                <td>15</td>
+                <td class="price">40,000</td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <div class="product-cell">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-1.2.1&auto=format&fit=crop&w=150&q=80" 
+                             alt="Chair" class="product-img">
+                        <span>Office Chair</span>
+                    </div>
+                </td>
+                <td><span class="category">Furniture</span></td>
+                <td>5</td>
+                <td class="price">12,000</td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <div class="product-cell">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-1.2.1&auto=format&fit=crop&w=150&q=80" 
+                             alt="Table" class="product-img">
+                        <span>Dining Table</span>
+                    </div>
+                </td>
+                <td><span class="category">Furniture</span></td>
+                <td>3</td>
+                <td class="price">35,000</td>
+            </tr>
+        </table>
+        
+        <div class="summary">
+            <strong>Total: 4 Products | 33 Items in Stock | Value: Ksh 1,620,000</strong>
+        </div>
+        
+        <h2 class="section-title">Our Store Location</h2>
+        <p>Visit our physical store in Nairobi:</p>
+        
+        <div class="address">
+            <p><strong>📍 Address:</strong> Moi Avenue, Nairobi Central Business District, Kenya</p>
+            <p><strong>📞 Phone:</strong> +254 700 123 456</p>
+            <p><strong>🕒 Hours:</strong> Monday - Saturday: 8:00 AM - 8:00 PM</p>
+        </div>
+        
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.818476287233!2d36.8171493743616!3d-1.2863467355699252!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1172d84d49a7%3A0xf7cf0254b297924c!2sNairobi!5e0!3m2!1sen!2ske!4v1707744000000!5m2!1sen!2ske"
+                allowfullscreen 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+        
+        <p style="margin-top: 15px; color: #666; font-size: 14px;">
+            <strong>Note:</strong> The map shows Nairobi city center. Zoom in to see exact location.
+        </p>
+        
+        <div class="footer">
+            <p>© 2024 Mvumilivu Online Store</p>
+            <p>Your trusted shopping partner | info@mvumilivustore.com</p>
+        </div>
+    </div>
 </body>
 </html>
